@@ -218,6 +218,7 @@
 | [0189-rotate-array](https://github.com/Rakshit12902/leetcodequestions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Rakshit12902/leetcodequestions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Rakshit12902/leetcodequestions/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Rakshit12902/leetcodequestions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Rakshit12902/leetcodequestions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rakshit12902/leetcodequestions/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rakshit12902/leetcodequestions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -744,4 +745,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rakshit12902/leetcodequestions/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rakshit12902/leetcodequestions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
