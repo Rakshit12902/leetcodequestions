@@ -229,6 +229,7 @@
 | [0509-fibonacci-number](https://github.com/Rakshit12902/leetcodequestions/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Rakshit12902/leetcodequestions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Rakshit12902/leetcodequestions/tree/master/0836-rectangle-overlap) |
+| [1103-distribute-candies-to-people](https://github.com/Rakshit12902/leetcodequestions/tree/master/1103-distribute-candies-to-people) |
 | [1140-stone-game-ii](https://github.com/Rakshit12902/leetcodequestions/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Rakshit12902/leetcodequestions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rakshit12902/leetcodequestions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -619,6 +620,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1103-distribute-candies-to-people](https://github.com/Rakshit12902/leetcodequestions/tree/master/1103-distribute-candies-to-people) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rakshit12902/leetcodequestions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Rakshit12902/leetcodequestions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Rakshit12902/leetcodequestions/tree/master/3498-reverse-degree-of-a-string) |
