@@ -397,6 +397,7 @@
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rakshit12902/leetcodequestions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Rakshit12902/leetcodequestions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/Rakshit12902/leetcodequestions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rakshit12902/leetcodequestions/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Rakshit12902/leetcodequestions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2076-process-restricted-friend-requests](https://github.com/Rakshit12902/leetcodequestions/tree/master/2076-process-restricted-friend-requests) |
